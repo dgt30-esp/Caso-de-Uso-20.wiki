@@ -51,6 +51,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes requisitos al contenido de los mensajes:
 
 * Se establece a continuación el orden, cantidad y frecuencia de los mensajes:
-  1. Eventos de tipo **Activo**, se enviarán mensajes durante el servicio, un mensaje cada 15 segundos .
+  1. Eventos de tipo **Activo**, se enviarán mensajes durante el servicio.
   1. Eventos de tipo **Finalizado**, un único mensaje.
 * Se aceptaran eventos con una antigüedad máxima de 15 segundos con respecto a la hora UTC, y que no sea un dato a futuro. En caso de no cumplirse, se recibirá un: HTTP Status: **400 Bad Request** Error code: 13
