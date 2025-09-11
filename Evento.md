@@ -17,7 +17,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
     "speed": 56.4,
     "vehicleStateId": 1,
     "hdop": "0",
-    "roadName": "N-451”",
+    "roadName": "N-451",
     "pk": 27.08
   }
   ```
