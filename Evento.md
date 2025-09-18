@@ -17,7 +17,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
     "speed": 56.4,
     "vehicleStateId": 1,
     "hdop": "0",
-    "roadName": "N-451",
+    "road": "N-451",
     "pk": 27.08
   }
   ```
@@ -42,7 +42,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
   - hdop * (número entero): calidad del número de satélites a los que se encuentra conectado. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
 
-  - nameRoad * (texto): nombre de la carretera en la que se encuenta el vehículo en ese momento
+  - road * (texto): nombre de la carretera en la que se encuenta el vehículo en ese momento
 
   - pk * (número decimal): punto kilométrico en que se encuentra el vehículo en ese momento
 
