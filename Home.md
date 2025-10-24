@@ -37,9 +37,9 @@ El protocolo admite un único patrón de mensajería, el patrón **Publicar-Susc
 
 La suscripción al servicio de quitanieves deberá ser a los tópicos:
 
-> out_usecase20_eva
+> out_usecase20_eva (vehículos de emergencia)
 
-> out_usecase20_snowplow
+> out_usecase20_snowplow (quitanieves)
 
 En los tópicos se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
