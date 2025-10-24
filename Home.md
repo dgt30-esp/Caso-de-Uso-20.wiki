@@ -35,11 +35,13 @@ Este caso de uso también dispone de un servicio de suscripción (recepción) de
 
 El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir** y cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
 
-La suscripción al servicio de quitanieves deberá ser al tópico:
+La suscripción al servicio de quitanieves deberá ser a los tópicos:
+
+> out_usecase20_eva
 
 > out_usecase20_snowplow
 
-En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
+En los tópicos se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
 ```json
 {
