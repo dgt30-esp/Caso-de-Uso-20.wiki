@@ -82,8 +82,6 @@ Todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inv
 }
 ```
 
-La información relativa a los errores en ese caso se puede encontrar aquí.
-
 Estos errores tendrán tres categorías principales:
 
 #### Error de Autentificación
