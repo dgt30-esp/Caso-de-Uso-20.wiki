@@ -53,4 +53,4 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 * Se establece a continuación el orden, cantidad y frecuencia de los mensajes:
   1. Eventos de tipo **Activo**, se enviarán mensajes durante el servicio.
   1. Eventos de tipo **Finalizado**, un único mensaje.
-* Se aceptaran eventos con una antigüedad máxima de 15 segundos con respecto a la hora UTC, y que no sea un dato a futuro. En caso de no cumplirse, se recibirá un: HTTP Status: **400 Bad Request** Error code: 13
+* Se aceptaran eventos con una antigüedad máxima de 15 segundos con respecto a la hora UTC, y que no sea un dato a futuro. En caso de no cumplirse, se recibirá un: HTTP Status: **400 Bad Request**
