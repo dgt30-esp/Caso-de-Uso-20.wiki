@@ -70,3 +70,66 @@ Se puede encontrar más información y un ejemplo de conexión [aquí](https://g
 
 **Nota:** *La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.*
 
+## Errores
+
+Todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inválidas**. El formato de la respuesta de error es como el siguiente ejemplo:
+
+```json
+{
+    "status": 401,
+    "code": 1,
+    "message": "User not found or valid"
+}
+```
+
+La información relativa a los errores en ese caso se puede encontrar aquí.
+
+Estos errores tendrán tres categorías principales:
+
+#### Error de Autentificación
+
+- HTTP Status: **401 - Unauthorized**
+  
+  | Code | Message                 |
+  | ---- | ----------------------- |
+  | 1    | User not found or valid |
+
+#### Error de Cliente
+
+- HTTP Status: **400 - Bad Request**
+  
+  | Code | Message                                                             |
+  | ---- | ------------------------------------------------------------------- |
+  | 0    | Authenticate                                                        |
+  | 2    | Entity ID not found                                                 |
+  | 3    | Missing required property                                           |
+  | 4    | The entity received cannot be processed                            |
+  | 5    | Incorrect token received                                            |
+  | 6    | There is an error with the token provided. Please request a new one |
+  | 7    | No token received                                                   |
+  | 8    | Event is marked as expired by timestamp                             |
+  | 9    | Missing request header                                              |
+  | 10   | Permission denied. Role assigned to user missing                    |
+  | 11   | There is an error in one or more elements of the list               |
+  | 12   | The actionId must be unique. This one has been already used         |
+  | 13   | The event type is 3. However, event has not been started            |
+  | 14   | The event has already been marked as finished                       |
+  | 16   | The event type must be between 2 and 3.                             |
+
+En el caso de obtener un *error 3 - Missing required property* la respuesta obtenida tendrá un valor en el *message* que nos indicará los campos que faltan por enviar:
+
+```json
+{
+    "status": 400,
+    "code": 3,
+    "message": "[eventTypeId: must not be null]"
+}
+```
+
+#### Error de Servidor
+
+- HTTP Status: **500 - Internal Server Error**
+  
+  | Code | Message        |
+  | ---- | -------------- |
+  | 15   | Internal error |
