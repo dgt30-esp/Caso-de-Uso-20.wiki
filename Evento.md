@@ -12,11 +12,11 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
     "timestamp": "{{$timestamp}}",
     "lon": -3.45643,
     "lat": 40.23421,
-    "eventTypeId": "2",
+    "eventTypeId": 2,
     "vehicleTypeId": 1,
     "speed": 56.4,
     "vehicleStateId": 1,
-    "hdop": "0",
+    "hdop": 0,
     "road": "N-451",
     "pk": 27.08
   }
@@ -40,11 +40,11 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
   - vehicleStateId * (número entero): Estado del vehículo, solo para quitanieves. Valores admitidos: 1 = Esparciendo sal, 2 = Pala bajada quitando nieve
 
-  - hdop * (número entero): calidad del número de satélites a los que se encuentra conectado. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
+  - hdop (número entero): calidad del número de satélites a los que se encuentra conectado. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
 
-  - road * (texto): nombre de la carretera en la que se encuenta el vehículo en ese momento
+  - road (texto): nombre de la carretera en la que se encuenta el vehículo en ese momento
 
-  - pk * (número decimal): punto kilométrico en que se encuentra el vehículo en ese momento
+  - pk (número decimal): punto kilométrico en que se encuentra el vehículo en ese momento
 
 #### Requisitos
 
